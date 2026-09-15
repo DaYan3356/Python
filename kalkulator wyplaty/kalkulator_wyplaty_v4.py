@@ -32,7 +32,7 @@ while True:
     if Licznik == 0:
         cofnij = 'cofnij'
         czy_wyplata = input('Hej słodziaku! Co Cię do nas dzisiaj sprowadza? :D ').lower()
-        if czy_wyplata != 'wypłata' nad czy_wyplata != 'wyplata':
+        if czy_wyplata != 'wypłata' and czy_wyplata != 'wyplata':
             print('Przepraszam Cię, ale jeszcze tego nie potrafie! Skontaktuj się z naszymi konsultantami')
             continue
 
